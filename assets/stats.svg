@@ -24,7 +24,7 @@
 </style>
 <rect x="1" y="1" width="448" height="243" rx="12" fill="url(#bg)"/>
 <rect class="glow" x="1" y="1" width="448" height="243" rx="12" fill="none" stroke="url(#border)" stroke-width="2"/>
-<text class="title" x="25" y="38">Estadísticas de Angelius6573 · 2026</text>
+<text class="title" x="25" y="38">Estadísticas de Angelius6573 · 2027</text>
 <g class="row" style="animation-delay:150ms"><path transform="translate(25 58)" d="M8 .5l2.3 4.7 5.2.8-3.8 3.6.9 5.2L8 12.3 3.4 14.8l.9-5.2L.5 6l5.2-.8z" fill="#c084fc"/><text class="label" x="52" y="70">Estrellas totales:</text><text class="value" x="250" y="70">0</text></g>
 <g class="row" style="animation-delay:300ms"><path transform="translate(25 86)" d="M8 4.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zM0 7h4.6v2H0zm11.4 0H16v2h-4.6z" fill="#c084fc"/><text class="label" x="52" y="98">Commits (último año):</text><text class="value" x="250" y="98">300</text></g>
 <g class="row" style="animation-delay:450ms"><path transform="translate(25 114)" d="M1 1h4v4H1zm5 0h4v4H6zm5 0h4v4h-4zM1 6h4v4H1zm5 0h4v4H6zm5 0h4v4h-4zM1 11h4v4H1zm5 0h4v4H6z" fill="#c084fc"/><text class="label" x="52" y="126">Contribuciones totales:</text><text class="value" x="250" y="126">317</text></g>
